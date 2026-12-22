@@ -1,0 +1,39 @@
+{
+  "name": "trivia",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "test": "ng test --watch=false",
+    "e2e": "node e2e/partidas.mjs",
+    "formato": "prettier --write \"src/**/*.{ts,css,html}\" \"e2e/*.mjs\""
+  },
+  "private": true,
+  "packageManager": "npm@11.6.2",
+  "dependencies": {
+    "@angular/common": "^21.2.0",
+    "@angular/compiler": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/platform-browser": "^21.2.0",
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "peerjs": "^1.5.5",
+    "rxjs": "~7.8.0",
+    "three": "^0.180.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.2.34",
+    "@angular/cli": "^21.2.34",
+    "@angular/compiler-cli": "^21.2.0",
+    "@types/three": "^0.180.0",
+    "jsdom": "^28.0.0",
+    "peer": "^1.0.2",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.8.1",
+    "typescript": "~5.9.2",
+    "vitest": "^4.0.8"
+  },
+  "description": "La isla del trivial: juego de preguntas en 3D para 2 a 14 jugadores"
+}
